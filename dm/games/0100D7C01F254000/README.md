@@ -9,6 +9,10 @@ Mac gameplay tested on an M4 Pro on 2026-10-31. Both games boot, create adventur
 
 The complete Mac shader build, GPU pipeline archive and self-contained Mac app passed build and signature checks on 2026-11-01. No iPhone build or test yet.
 
+## Android
+
+On 2026-12-03, a Peanuts test APK built from `7fa6ddbf` with this profile compiled all 69,924 shaders on an OPPO PMA110 (Adreno 840, Android 17). With Turnip Gen8 V39, handheld mode and a 30 fps cap, update 1.0.2 rendered the opening and reached the DQ I / DQ II selection screen in Simplified Chinese. Gameplay after selection and the system Vulkan driver remain unverified on this device.
+
 ## What it needs
 
 | Setting | Why |
