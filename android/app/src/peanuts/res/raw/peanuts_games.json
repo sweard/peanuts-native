@@ -27,6 +27,7 @@
     "01006B601380E000",
     "010028600EBDA000",
     "010015100B514000",
+    "0100D7C01F254000",
     "01003E601E324000",
     "0100C510166F0000",
     "0100C2901153C000",
@@ -876,6 +877,25 @@
       ],
       "profile": "dm/games/010035F022078000/game.tsv",
       "note": "dm/games/010035F022078000/README.md"
+    },
+    {
+      "title_id": "0100D7C01F254000",
+      "name": "DRAGON QUEST I & II HD-2D Remake",
+      "profile_name": "DRAGON QUEST I & II HD-2D Remake",
+      "builds": [
+        {
+          "version": "v131072",
+          "number": 131072,
+          "display": "1.0.2"
+        }
+      ],
+      "readme_update": "1.0.2 (local build)",
+      "package": "v131072",
+      "companion": false,
+      "since": null,
+      "contributors": [],
+      "profile": "dm/games/0100D7C01F254000/game.tsv",
+      "note": "dm/games/0100D7C01F254000/README.md"
     },
     {
       "title_id": "01003E601E324000",

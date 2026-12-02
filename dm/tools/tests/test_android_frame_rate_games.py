@@ -193,6 +193,7 @@ class ReleaseGameCaps(unittest.TestCase):
 
 
 EXPECTED = {
+    '0100D7C01F254000': ('DRAGON QUEST I & II HD-2D Remake', 'target', '-', 'own,60,30,20,15', 'own,60,30,20,15', 'own,60,30,20,15', 'profile 60', '-'),
     '0100000000010000': ('Super Mario Odyssey', 'target', '-', 'own,60,30,20,15', 'own,60,30,20,15', 'own,60,30,20,15', '60', '-'),
     '0100000011D90000': ('Pokémon Brilliant Diamond', 'limit', '-', 'own,60,45,40,30', 'own,90,60,45,40,30', 'own,120,90,60,45,40,30', '-', 'high'),
     '010015100B514000': ('Super Mario Bros. Wonder', 'limit', '-', 'own,60,45,40,30,20', 'own,90,60,45,40,30,20', 'own,120,90,60,45,40,30,20', '-', 'high'),
